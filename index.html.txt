@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Crispaura Dry Foods - Premium Quality Dry Foods for a Healthier Lifestyle. Shop dried fruits, nuts, and healthy snacks.">
+    <meta name="keywords" content="dry foods, dried fruits, nuts, healthy snacks, organic, premium quality">
+    <meta name="author" content="Crispaura Dry Foods">
+    <meta property="og:title" content="Crispaura Dry Foods - Premium Quality Dry Foods">
+    <meta property="og:description" content="Discover our premium selection of dried fruits, nuts, and healthy snacks for a healthier lifestyle.">
+    <meta property="og:type" content="website">
+    <title>Crispaura Dry Foods | Premium Quality Dry Foods for a Healthier Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Crispaura</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-subtitle">Nature's Finest Selection</span>
+                <h1 class="hero-title">Crispaura Dry Foods</h1>
+                <p class="hero-tagline">Premium Quality Dry Foods for a Healthier Lifestyle</p>
+                <p class="hero-description">Discover our exquisite collection of sun-dried fruits, premium nuts, and wholesome snacks — carefully sourced and perfectly preserved for your well-being.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="#products" class="btn btn-outline">View Products</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=600&h=700&fit=crop" alt="Premium Dry Foods Collection">
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-award"></i>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fas fa-leaf"></i>
+                        <span>100% Natural</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#featured"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Curated Selection</span>
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-description">Handpicked favorites loved by our customers</p>
+            </div>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Featured products loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-us" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Promise</span>
+                <h2 class="section-title">Why Choose Crispaura?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>100% Natural</h3>
+                    <p>All our products are free from artificial preservatives, colors, and flavors. Pure nature in every bite.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>We source only the finest ingredients from trusted farmers and suppliers worldwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Food Safety</h3>
+                    <p>Certified with international food safety standards. Every batch is tested for quality assurance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and reliable shipping with careful packaging to preserve freshness and quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Collection</span>
+                <h2 class="section-title">All Products</h2>
+                <p class="section-description">Browse our complete range of premium dry foods</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="dried-fruit">Dried Fruits</button>
+                <button class="filter-btn" data-filter="nuts">Nuts</button>
+                <button class="filter-btn" data-filter="mixed">Mixed</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="section best-sellers" id="best-sellers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Most Popular</span>
+                <h2 class="section-title">Best Sellers</h2>
+            </div>
+            <div class="products-grid" id="bestSellers">
+                <!-- Best sellers loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Benefits Section -->
+    <section class="section health-benefits" id="health-benefits">
+        <div class="container">
+            <div class="benefits-content">
+                <div class="benefits-text">
+                    <span class="section-subtitle">Nutrition & Wellness</span>
+                    <h2 class="section-title">Health Benefits of Dry Foods</h2>
+                    <p class="benefits-intro">Incorporating dry fruits and nuts into your daily diet offers numerous health benefits backed by science.</p>
+
+                    <div class="benefit-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-heart"></i></div>
+                            <div class="benefit-info">
+                                <h4>Heart Health</h4>
+                                <p>Rich in healthy fats and antioxidants that support cardiovascular wellness</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+                            <div class="benefit-info">
+                                <h4>Natural Energy</h4>
+                                <p>High-quality carbohydrates and proteins for sustained energy throughout the day</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-brain"></i></div>
+                            <div class="benefit-info">
+                                <h4>Brain Function</h4>
+                                <p>Omega-3 fatty acids and vitamins that enhance cognitive performance</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-apple-alt"></i></div>
+                            <div class="benefit-info">
+                                <h4>Rich in Fiber</h4>
+                                <p>Promotes digestive health and helps maintain a healthy weight</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-image">
+                    <img src="https://images.unsplash.com/photo-1606923829579-0cb981a83e2e?w=500&h=600&fit=crop" alt="Healthy Dry Foods">
+                    <div class="stats-card">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Products</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Natural</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&h=600&fit=crop" alt="About Crispaura">
+                    <div class="experience-badge">
+                        <span class="exp-years">15+</span>
+                        <span class="exp-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">About Crispaura Dry Foods</h2>
+                    <p>Founded with a passion for wholesome nutrition, Crispaura Dry Foods has been bringing nature's finest bounty to health-conscious consumers for over 15 years.</p>
+                    <p>Our journey began with a simple belief: that everyone deserves access to premium quality, natural dry foods that nourish both body and soul.</p>
+
+                    <div class="about-mission">
+                        <h4><i class="fas fa-bullseye"></i> Our Mission</h4>
+                        <p>To provide the highest quality natural dry foods while promoting sustainable farming practices and supporting local communities.</p>
+                    </div>
+
+                    <div class="about-vision">
+                        <h4><i class="fas fa-eye"></i> Our Vision</h4>
+                        <p>To become the world's most trusted source for premium dry foods, inspiring healthier lifestyles one snack at a time.</p>
+                    </div>
+
+                    <div class="quality-commitment">
+                        <h4><i class="fas fa-check-circle"></i> Quality Commitment</h4>
+                        <ul>
+                            <li>Rigorous quality control at every stage</li>
+                            <li>Direct partnerships with certified farms</li>
+                            <li>State-of-the-art packaging facilities</li>
+                            <li>Regular third-party audits and certifications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"The dried mango is absolutely incredible! I've never tasted anything so fresh and flavorful. Crispaura has become my go-to for healthy snacks."</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Sarah M.">
+                        <div class="reviewer-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Premium quality almonds and cashews. The packaging keeps everything fresh, and the taste is consistently excellent. Highly recommend!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="James R.">
+                        <div class="reviewer-info">
+                            <h4>James Rodriguez</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"The mixed dry fruits pack is perfect for my family. Great variety, amazing quality, and the kids love it. Fast shipping too!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Emily T.">
+                        <div class="reviewer-info">
+                            <h4>Emily Thompson</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How should I store my dry foods?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Store in a cool, dry place away from direct sunlight. Once opened, keep in an airtight container to maintain freshness. Most products stay fresh for 6-12 months when stored properly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are your products organic?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Many of our products are certified organic. Look for the organic badge on product pages. All our products are 100% natural with no artificial additives.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your shipping policy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer free shipping on orders over $50. Standard delivery takes 3-5 business days. Express shipping is available for 1-2 day delivery at an additional cost.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer bulk or wholesale pricing?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer special pricing for bulk orders over $200. Contact our sales team for wholesale inquiries and custom orders for businesses.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your return policy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We stand behind our quality with a 100% satisfaction guarantee. If you're not happy with your purchase, contact us within 30 days for a full refund or replacement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="section contact-cta" id="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Health Journey?</h2>
+                <p>Explore our premium collection and experience the Crispaura difference today.</p>
+                <a href="#products" class="btn btn-primary btn-large">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                        <span>Mon - Fri, 9am - 6pm EST</span>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email</h4>
+                        <p>hello@crispaura.com</p>
+                        <span>We reply within 24 hours</span>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Location</h4>
+                        <p>123 Nature Lane, Suite 100</p>
+                        <span>Portland, OR 97201</span>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-share-alt"></i></div>
+                        <h4>Social Media</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a Message</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="How can we help?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us more about your inquiry..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.0!2d-122.6750!3d45.5051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzE4LjQiTiAxMjLCsDQwJzMwLjAiVw!5e0!3m2!1sen!2sus!4v1" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers, health tips, and new product updates delivered to your inbox.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Crispaura</span>
+                    </a>
+                    <p>Premium quality dry foods for a healthier lifestyle. Nature's finest, delivered to your door.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">Dried Fruits</a></li>
+                        <li><a href="#products">Nuts & Seeds</a></li>
+                        <li><a href="#products">Mixed Packs</a></li>
+                        <li><a href="#products">Gift Boxes</a></li>
+                        <li><a href="#products">Bulk Orders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#contact">Help Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crispaura Dry Foods. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> for a healthier world</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
